@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewind Kart Cup — drift the Lantern Coast</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Tidewind Kart Cup racing game"></canvas>
+  <div class="bar">
+    <button id="start" class="primary">START RACE</button>
+    <button id="difficulty">DIFFICULTY: PRO</button>
+    <button id="mute">SOUND: ON</button>
+    <span class="hint">8 karts · 3 laps · drift-boost · 4 items — cross the finish first!</span>
+  </div>
+  <div class="touch" aria-label="Touch controls">
+    <div class="cluster">
+      <button id="left" aria-label="Steer left">◀</button>
+      <button id="right" aria-label="Steer right">▶</button>
+      <button id="drift">DRIFT</button>
+    </div>
+    <div class="cluster">
+      <button id="item">ITEM</button>
+      <button id="brake">BRAKE</button>
+      <button id="gas" class="primary">GAS</button>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
